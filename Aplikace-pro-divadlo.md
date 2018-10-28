@@ -1,5 +1,3 @@
-Aplikace pro divadlo
-
 Dvě možnosti přístupu zákazníků: Zobrazení vstupenky bez nutnosti přihlášení do aplikace. Stačí vyplnit id vstupenky a zobrazí se informace k představení a k rezervaci vstupenky. Možnost vytvoření účtu (e-mail a heslo). Po přihlášení může vidět všechny své vstupenky. Také může rezervovat nové vstupenky apod.
 
 Přístup zaměstnanců: Mohou vytvářet nové rezervace vstupenek (např. jako prodej na místě). Označit použití vstupenky. Zde by byla implementace tak, aby šlo jednoduše nahradit ruční vkládání kódu vstupenky nějakou čtečkou kódu. Mohou zakládat nová představení a přidávat jejich termíny. U zaměstnanců pro jednoduchost neřešíme rozdělení rolí. Všichni mohou všechno.
