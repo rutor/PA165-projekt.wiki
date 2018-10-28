@@ -7,3 +7,4 @@ Základ tvoří webová aplikace, kde na hlavní stránce jsou vypsaná jednotli
 Každý zákazník si může zobrazit své vstupenky, a to buď vyhledáním pomocí unikátního kódu vstupenky nebo ve svém přehledu zakoupených vstupenek po přihlášení.
 
 Zaměstnanci pracují s aplikací jen po přihlášení. Vidí všechny zakoupené vstupenky. Mají snadný přístup k aktuálním představením pro kontrolu vstupenek a možnost prodat další vstupenky na toto představení. Zaměstnanci mohou provádět všechny CRUD operace.
+![a](https://drive.google.com/open?id=1-j4APS1Jy_YaRaj-f6PB9MwW-Ve1g-zq)
