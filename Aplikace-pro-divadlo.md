@@ -8,6 +8,8 @@ Každý zákazník si může zobrazit své vstupenky, a to buď vyhledáním pom
 
 Zaměstnanci pracují s aplikací jen po přihlášení. Vidí všechny zakoupené vstupenky. Mají snadný přístup k aktuálním představením pro kontrolu vstupenek a možnost prodat další vstupenky na toto představení. Zaměstnanci mohou provádět všechny CRUD operace.
 
-![class diagram](https://user-images.githubusercontent.com/11397298/47622899-d8e76780-db0a-11e8-82a8-bf27345776ad.png)
+
+![class diagram](https://user-images.githubusercontent.com/11397298/47686272-90977a80-dbda-11e8-9f28-32949765393e.png)
+
 
 ![usecasediagram](https://user-images.githubusercontent.com/11397298/47684994-347e2780-dbd5-11e8-87cb-3ed62b34e0d9.png)
