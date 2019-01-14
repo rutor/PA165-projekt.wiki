@@ -10,10 +10,15 @@ Zaměstnanci pracují s aplikací jen po přihlášení. Vidí všechny zakoupen
 
 Aktuální uživatelské účty:
 Users:
+
 login: rober@dudas.cz, heslo: 123456789
+
 login: lukas@tyrychtr.cz, heslo: lukastyrychtr
+
 login: anna@trnkalova.cz, heslo: annatrnkalova
+
 Admin:
+
 login: tomas@rudolf.cz, heslo: Passw0rd
 
 
