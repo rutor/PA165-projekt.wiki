@@ -8,6 +8,14 @@ Každý zákazník si může zobrazit své vstupenky, a to buď vyhledáním pom
 
 Zaměstnanci pracují s aplikací jen po přihlášení. Vidí všechny zakoupené vstupenky. Mají snadný přístup k aktuálním představením pro kontrolu vstupenek a možnost prodat další vstupenky na toto představení. Zaměstnanci mohou provádět všechny CRUD operace.
 
+Aktuální uživatelské účty:
+Users:
+login: rober@dudas.cz, heslo: 123456789
+login: lukas@tyrychtr.cz, heslo: lukastyrychtr
+login: anna@trnkalova.cz, heslo: annatrnkalova
+Admin:
+login: tomas@rudolf.cz, heslo: Passw0rd
+
 
 ![class diagram](https://user-images.githubusercontent.com/11397298/47686272-90977a80-dbda-11e8-9f28-32949765393e.png)
 
